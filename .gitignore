@@ -1,0 +1,15 @@
+/target
+node_modules/
+**/node_modules/
+**/test_snapshots
+**/test_snapshots/
+*.snap
+*.snapshot
+*.local
+.DS_Store
+.env
+.env.*
+.cargo_home/
+
+CLAUDE.md
+plan.md

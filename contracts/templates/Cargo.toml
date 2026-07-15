@@ -1,0 +1,15 @@
+[package]
+name = "templates"
+version = "0.1.0"
+edition = "2021"
+description = "Vinculum Soroban contract template — canonical starting point for new contracts"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+vinculum_errors = { version = "0.1.0", path = "../vinculum_errors" }
+soroban-sdk = "22.0"
+
+[dev-dependencies]
+soroban-sdk = { version = "22.0", features = ["testutils"] }

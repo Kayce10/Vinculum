@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["contracts/vinculum_bond", "contracts/vinculum_delegation", "contracts/vinculum_registry", "contracts/vinculum_treasury", "contracts/timelock", "contracts/arbitration", "contracts/vinculum_multisig", "contracts/admin", "contracts/vinculum_errors", "contracts/vinculum_math", "contracts/templates", "contracts/vinculum_governance", "crates/vinculum_admin_cli", "crates/testutils"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

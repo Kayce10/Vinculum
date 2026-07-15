@@ -1,0 +1,14 @@
+[package]
+name = "vinculum_errors"
+version = "0.1.0"
+edition = "2021"
+description = "Shared error types for all Vinculum smart contracts"
+
+[lib]
+crate-type = ["lib"]
+
+[dependencies]
+soroban-sdk = { version = "22.0" }
+
+[dev-dependencies]
+soroban-sdk = { version = "22.0", features = ["testutils"] }

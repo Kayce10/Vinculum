@@ -1,0 +1,15 @@
+[package]
+name = "vinculum_arbitration"
+version = "0.1.0"
+edition = "2021"
+description = "Vinculum arbitration voting system — weighted voting for dispute resolution"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+soroban-sdk = "22.0"
+vinculum_errors = { path = "../vinculum_errors" }
+
+[dev-dependencies]
+soroban-sdk = { version = "22.0", features = ["testutils"] }

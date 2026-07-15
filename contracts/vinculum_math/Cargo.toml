@@ -1,0 +1,12 @@
+[package]
+name = "vinculum_math"
+version = "0.1.0"
+edition = "2021"
+description = "Shared overflow-safe arithmetic helpers for Vinculum contracts."
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+ethnum = { version = "1.5.2", default-features = false }
+vinculum_errors = { path = "../vinculum_errors" }
